@@ -1,0 +1,86 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:white;
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:#222;
+position:relative;
+}
+
+.logo{
+font-weight:bold;
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle{
+display:none;
+}
+
+/* DESKTOP MENU */
+.nav-links{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+}
+
+/* ICONS */
+.hamburger{
+display:none;
+font-size:26px;
+cursor:pointer;
+}
+
+.close-btn{
+display:none;
+font-size:24px;
+cursor:pointer;
+margin-bottom:20px;
+}
+
+/* 🔥 MOBILE STYLE */
+@media(max-width:800px){
+
+.hamburger{
+display:block;
+}
+
+.nav-links{
+position:fixed;
+top:0;
+right:-100%;
+width:250px;
+height:100vh;
+background:#333;
+flex-direction:column;
+padding:40px 20px;
+transition:0.4s ease;
+}
+
+/* When checkbox checked → show menu */
+#menu-toggle:checked ~ .nav-links{
+right:0;
+}
+
+.close-btn{
+display:block;
+}
+
+}
